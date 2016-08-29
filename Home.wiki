@@ -2,4 +2,7 @@
 
 This is a Wiki to keep information and links about neural machine translation.
 
-[[News]]
+* [[News]]
+* [[Background]]
+* [[Models]]
+* [[Tools]]
