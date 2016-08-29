@@ -1,6 +1,5 @@
 = New publications, developments and events =
 
-* [[http://ufal.mff.cuni.cz/mtm16/projects.html|Neural MT Marathon]] in Prague
 * [[http://arxiv.org/abs/1608.06043|Context Gates for Neural Machine Translation]] (Zhaopeng Tu, Yang Liu, Zhengdong Lu, Xiaohua Liu, Hang Li) \\
   Context gates that control the influence of source and target context when generating words. Intuition: Content words should rely more on source language context whereas function words should look more at target language context.
 
@@ -9,3 +8,7 @@
 * [[https://arxiv.org/abs/1601.01073|Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism]] (Orhan Firat, Kyunghyun Cho, Yoshua Bengio)
 * [[http://arxiv.org/abs/1511.06114|Multi-task Sequence to Sequence Learning]]
 (Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol Vinyals, Lukasz Kaiser)
+
+== Events ==
+
+* [[http://ufal.mff.cuni.cz/mtm16/projects.html|Neural MT Marathon]] in Prague
