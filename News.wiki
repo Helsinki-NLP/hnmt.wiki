@@ -27,7 +27,7 @@ for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengi
 == Improved alignment models ==
 
 * [[http://arxiv.org/pdf/1601.03317v3.pdf|Implicit Distortion and Fertility Models for
-Attention-based Encoder-Decoder NMT Model](Shi Feng, Shujie Liu, Mu Li and Ming Zhou, 2016) \\
+Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming Zhou, 2016) \\
   Extensions to the basic attention mechanisms that do not assume independence between alignment links (like IBM model 1), using a recurrent attention state.
 * [[http://aclweb.org/anthology/N/N16/N16-1102.pdf|Incorporating Structural Alignment Biases into an Attentional Neural Translation Model]] (Trevor Cohn, Cong Duy Vu Hoang, Ekaterina Vymolova, Kaisheng Yao, Chris Dyer and Gholamreza Haffari, NAACL 2016) \\
   Another approach that borrow ideas from the higher IBM models into attention models for NMT. After skimming through, it seems like they are simply feeding the kind of statistics IBM models use (jump lengths, fertility, etc.) directly into the attention subnetwork.
