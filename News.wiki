@@ -5,9 +5,12 @@
 
 == Multilingual Models ==
 
-* [[https://arxiv.org/abs/1601.01073|Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism]] (Orhan Firat, Kyunghyun Cho, Yoshua Bengio)
+* [[https://arxiv.org/abs/1601.01073|Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism]] (Orhan Firat, Kyunghyun Cho, Yoshua Bengio) \\
+  They go beyond Dong et al. (2015) below, using many-to-many translation. While the number of parameters is linear in the number of languages, as far as I can tell the computational complexity is still quadratic, so it would be challenging with Europarl and out of the question with the Bible corpus.
 * [[http://arxiv.org/abs/1511.06114|Multi-task Sequence to Sequence Learning]]
 (Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol Vinyals, Lukasz Kaiser)
+* [[http://www.aclweb.org/anthology/P15-1166|Multi-Task Learning for Multiple Language Translation]] (Daxiang Dong, Hua Wu, Wei He, Dianhai Yu and Haifeng Wang, ACL 2015) \\
+  One-to-many translation using a simple sequence-to-sequence model with attention.
 
 == Supervision at different layers ==
 * [[http://aclweb.org/anthology/P/P16/P16-2038.pdf|Deep multi-task learning with low level tasks supervised at lower layers]] (Anders Søgaard and Yoav Goldberg, ACL 2016) \\
