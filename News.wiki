@@ -19,6 +19,8 @@
 * [[http://aclweb.org/anthology/P/P16/P16-1160.pdf|A Character-Level Decoder without Explicit Segmentation
 for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengio, ACL 2016) \\
   Using a character-level decoder but subword (byte-pair encoding) encoder, which also works well. The conclusion from this, along with Luong and Manning (2016) above and Robert's experiments is that character-level encoders are difficult to train, but decoders are no problem. Chung et al. also propose a special recurrent network to capture short- and long-range dependencies, but the advantage of this seems pretty limited, although it might help for very long sentences.
+* [[http://aclweb.org/anthology/P/P16/P16-2058.pdf|Character-based Neural Machine Translation]] (Marta R. Costa-jussa` and Jose A. R. Fonollosa, ACL 2016) \\
+  Similar idea to Luong and Manning (2016), but using convolution rather than LSTM and applied only on the source side. The target side seems to be completely word-based.
 
 == Supervision at different layers ==
 * [[http://aclweb.org/anthology/P/P16/P16-2038.pdf|Deep multi-task learning with low level tasks supervised at lower layers]] (Anders Søgaard and Yoav Goldberg, ACL 2016) \\
