@@ -24,6 +24,14 @@ for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengi
 * [[http://aclweb.org/anthology/P/P16/P16-1162.pdf|Neural Machine Translation of Rare Words with Subword Units]] (Rico Sennrich and Barry Haddow and Alexandra Birch, ACL 2016) \\
   Using byte-pair encoding to create subword units, which can be used out-of-the-box with standard NMT models to reduce data sparsity.
 
+== Improved alignment models ==
+
+* [[http://arxiv.org/pdf/1601.03317v3.pdf|Implicit Distortion and Fertility Models for
+Attention-based Encoder-Decoder NMT Model](Shi Feng, Shujie Liu, Mu Li and Ming Zhou, 2016) \\
+  Extensions to the basic attention mechanisms that do not assume independence between alignment links (like IBM model 1), using a recurrent attention state.
+* [[http://aclweb.org/anthology/N/N16/N16-1102.pdf|Incorporating Structural Alignment Biases into an Attentional Neural Translation Model]] (Trevor Cohn, Cong Duy Vu Hoang, Ekaterina Vymolova, Kaisheng Yao, Chris Dyer and Gholamreza Haffari, NAACL 2016) \\
+  Another approach that borrow ideas from the higher IBM models into attention models for NMT. After skimming through, it seems like they are simply feeding the kind of statistics IBM models use (jump lengths, fertility, etc.) directly into the attention subnetwork.
+
 == Supervision at different layers ==
 * [[http://aclweb.org/anthology/P/P16/P16-2038.pdf|Deep multi-task learning with low level tasks supervised at lower layers]] (Anders Søgaard and Yoav Goldberg, ACL 2016) \\
   Supervising multi-task learning with some kind of hierarchical structure at multiple layers works well, they explore it for POS tagging+supertagging, but Robert's preliminary experiments indicate that it also works for attention-based NMT where alignments from a Bayesian IBM model are used for inner-layer supervision of attention.
