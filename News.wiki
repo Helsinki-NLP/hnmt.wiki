@@ -9,6 +9,17 @@
 * [[http://arxiv.org/abs/1511.06114|Multi-task Sequence to Sequence Learning]]
 (Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol Vinyals, Lukasz Kaiser)
 
+== Supervision at different layers ==
+* [[http://aclweb.org/anthology/P/P16/P16-2038.pdf|Deep multi-task learning with low level tasks supervised at lower layers]] (Anders Søgaard and Yoav Goldberg, ACL 2016) \\
+  Supervising multi-task learning with some kind of hierarchical structure at multiple layers works well, they explore it for POS tagging+supertagging, but Robert's preliminary experiments indicate that it also works for attention-based NMT where alignments from a Bayesian IBM model are used for inner-layer supervision of attention.
+
+== Optimization and regularization methods ==
+
+* [[http://arxiv.org/abs/1512.05287|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks]] (Yarin Gal, 2015) \\
+  Dropout has been very successful for regularization of different types of networks, but it has been difficult to apply to RNNs. Gal presents a method that actually works, has a theoretical foundation on variational Bayesian method (so it is sometimes referred to as "variational dropout"), and has been adopted by several people already. Drastically reduces overfitting, but comes at the cost of somewhat slower convergence. Implemented in BNAS.
+* [[http://arxiv.org/abs/1607.06450v1|Layer Normalization]] (Jimmy Lei Ba, Jamie Ryan Kiros and Geoffrey E. Hinton, 2016) \\
+  Similar to Batch Normalization, but normalizing over the nodes in a layer rather than over the same node in a minibatch. Easy to apply to recurrent networks, and Robert's experiments show that their first LSTM variant (equations 20--22) works better than the second one (equations 29--31). Combines well with variational dropout. In particular initial convergence is much faster using layer normalization, but I am not yet sure how much it affects overall performance at convergence for NMT. Implemented in BNAS.
+
 == Events ==
 
 * [[http://ufal.mff.cuni.cz/mtm16/projects.html|Neural MT Marathon]] in Prague
