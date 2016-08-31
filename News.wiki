@@ -12,6 +12,14 @@
 * [[http://www.aclweb.org/anthology/P15-1166|Multi-Task Learning for Multiple Language Translation]] (Daxiang Dong, Hua Wu, Wei He, Dianhai Yu and Haifeng Wang, ACL 2015) \\
   One-to-many translation using a simple sequence-to-sequence model with attention.
 
+== Subword and character based methods ==
+
+* [[http://aclweb.org/anthology/P/P16/P16-1100.pdf|Achieving Open Vocabulary Neural Machine Translation with Hybrid Word-Character Models]] (Minh-Thang Luong and Christopher D. Manning, ACL 2016) \\
+  They use a limited vocabulary but use character LSTMs instead of <UNK> tokens, both for the encoder and decoder. This works better than a purely word-based approach with heuristics for <UNK> substitution. They also find that purely character-based models work, but are slow (about three months) to train.
+* [[http://aclweb.org/anthology/P/P16/P16-1160.pdf|A Character-Level Decoder without Explicit Segmentation
+for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengio, ACL 2016) \\
+  Using a character-level decoder but subword (byte-pair encoding) encoder, which also works well. The conclusion from this, along with Luong and Manning (2016) above and Robert's experiments is that character-level encoders are difficult to train, but decoders are no problem. Chung et al. also propose a special recurrent network to capture short- and long-range dependencies, but the advantage of this seems pretty limited, although it might help for very long sentences.
+
 == Supervision at different layers ==
 * [[http://aclweb.org/anthology/P/P16/P16-2038.pdf|Deep multi-task learning with low level tasks supervised at lower layers]] (Anders Søgaard and Yoav Goldberg, ACL 2016) \\
   Supervising multi-task learning with some kind of hierarchical structure at multiple layers works well, they explore it for POS tagging+supertagging, but Robert's preliminary experiments indicate that it also works for attention-based NMT where alignments from a Bayesian IBM model are used for inner-layer supervision of attention.
