@@ -43,6 +43,11 @@ Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming
 * [[http://arxiv.org/abs/1607.06450v1|Layer Normalization]] (Jimmy Lei Ba, Jamie Ryan Kiros and Geoffrey E. Hinton, 2016) \\
   Similar to Batch Normalization, but normalizing over the nodes in a layer rather than over the same node in a minibatch. Easy to apply to recurrent networks, and Robert's experiments show that their first LSTM variant (equations 20--22) works better than the second one (equations 29--31). Combines well with variational dropout. In particular initial convergence is much faster using layer normalization, but I am not yet sure how much it affects overall performance at convergence for NMT. Implemented in BNAS.
 
+== Cool stuff, possibly useful ==
+
+* [[http://aclweb.org/anthology/W/W16/W16-1614.pdf|Towards cross-lingual distributed representations without parallel text trained with adversarial autoencoders]] (Antonio Valerio Miceli Barone, ACL 2016 representation workshop) \\
+  Multilingual word vectors without parallel or even comparable corpora, simply trying to enforce similar distributions between the vector spaces of different languages. Seems to work so-so under these very restricted unsupervised conditions, but could it be used to improve low-resource word vectors?
+
 == Events ==
 
 * [[http://ufal.mff.cuni.cz/mtm16/projects.html|Neural MT Marathon]] in Prague
