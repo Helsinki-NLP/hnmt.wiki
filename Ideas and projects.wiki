@@ -28,3 +28,5 @@ This should be something like a concrete near-term research agenda.
 == Vague ideas and possible directions ==
 
 * Recurrent networks with additional memory, stacks, etc. have been explored, but mostly by the machine learning community for toy problems (and to some extent by the question answering and parsing communities). Are any of these useful for NMT? [[http://arxiv.org/pdf/1503.08895v5.pdf|Memory networks]] have shown some promise for language modeling at least.
+
+* Character-based language models provide a rather unbiased (with respect to tokenization/unknown word issues) estimate of information content. In addition they can be conditioned on monolingual context alone (language model) or also crosslingual context (translation). Should we be evaluating the difference between these (somewhat related: [[http://www.isi.edu/natural-language/mt/compression-emnlp15.pdf|Zoph et al. 2015]]), to compare the contributions between the encoder and decoder parts of a model?
