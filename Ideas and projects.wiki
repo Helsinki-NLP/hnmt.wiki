@@ -21,8 +21,10 @@ This should be something like a concrete near-term research agenda.
 
 * Can a purely character-based encoder be made practical? What about monolingual pretraining as a language model, or using supervised attention (see above)?
 
+* Can auxiliary loss from other tasks, such as source-side language modeling, improve NMT? This is another possible solution to speed up the training of a character-based encoder (see above).
+
 * Use a single attentional encoder-decoder pair with multiple languages, selected by feeding language vectors (also learned) to the encoder and decoder. This is similar to Robert's SIGMORPHON system, except then the task was to map between different inflections, but the point is that a single decoder can learn to perform different kinds of related transformations controlled by a vector appended to the input.
 
 == Vague ideas and possible directions ==
 
-* Recurrent networks with additional memory, stacks, etc. have been explored, but mostly by the machine learning community for toy problems (and to some extent by the parsing community). Are any of these useful for NMT?
+* Recurrent networks with additional memory, stacks, etc. have been explored, but mostly by the machine learning community for toy problems (and to some extent by the question answering and parsing communities). Are any of these useful for NMT? [[http://arxiv.org/pdf/1503.08895v5.pdf|Memory networks]] have shown some promise for language modeling at least.
