@@ -11,3 +11,5 @@ This is a Wiki to keep information and links about neural machine translation.
 * [[Models]]
 * [[Tools]]
 * [[People]]
+* [[Interesting translations]]
+** Partly entertainment, but hopefully also insights into what NMT systems can do.
