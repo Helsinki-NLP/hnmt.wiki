@@ -2,11 +2,6 @@
 
 A list of NMT implementations copied from https://github.com/jonsafari/nmt-list
 
-## Contributions
-
-Feel free add to this, via a [pull request](https://help.github.com/articles/creating-a-pull-request)
-
-## The List
 | Software | Who | Backend | Comments |
 | -------- | --- | ------- | -------- |
 [AmuNMT decoder](https://github.com/emjotde/amunmt) | [Marcin](https://github.com/emjotde) | Custom | compatible with Nematus models |
