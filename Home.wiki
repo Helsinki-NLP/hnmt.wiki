@@ -7,8 +7,7 @@ This is a Wiki to keep information and links about neural machine translation.
 ** Events and conferences.
 * [[Ideas and projects]]
 ** Our shared to do list (and wish list).
-* [[Background]]
-* [[Models]]
+* [[Background and Models]]
 * [[Tools]]
 * [[People]]
 * [[Interesting translations]]
