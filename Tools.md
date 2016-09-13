@@ -4,11 +4,11 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 
 | Software | Who | Backend | Comments |
 | -------- | --- | ------- | -------- |
-| [HNMT](https://github.com/robertostling/hnmt) | [Robert Östling](https://github.com/robertostling) | [Theano](https://github.com/Theano/Theano) | [BNAS](https://github.com/robertostling/bnas) |
 | [AmuNMT decoder](https://github.com/emjotde/amunmt) | [Marcin Junczys-Dowmunt](https://github.com/emjotde) | Custom | compatible with Nematus models |
+| [Blocks](https://github.com/mila-udem/blocks-examples/tree/master/machine_translation) | [MILA](https://github.com/mila-udem) | [Theano](https://github.com/Theano/Theano) | |
 | [dl4mt-tutorial](https://github.com/nyu-dl/dl4mt-tutorial) | [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
 | [groundhog](https://github.com/lisa-groundhog/GroundHog/tree/master/experiments/nmt) | [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | discontinued |
-| [Blocks](https://github.com/mila-udem/blocks-examples/tree/master/machine_translation) | [MILA](https://github.com/mila-udem) | [Theano](https://github.com/Theano/Theano) | |
+| [HNMT](https://github.com/robertostling/hnmt) | [Robert Östling](https://github.com/robertostling) | [Theano](https://github.com/Theano/Theano) | [BNAS](https://github.com/robertostling/bnas) |
 | [lamtram](https://github.com/neubig/lamtram) | [Graham Neubig](https://github.com/neubig) | [CNN](https://github.com/clab/cnn) | |
 | [mantis](https://github.com/trevorcohn/mantis) | [Trevor Cohn](https://github.com/trevorcohn) | [CNN](https://github.com/clab/cnn) | |
 | [Nematus](https://github.com/rsennrich/nematus) | [Rico Sennrich](https://github.com/rsennrich), [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
