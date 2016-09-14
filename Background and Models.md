@@ -1,27 +1,28 @@
-* [MILA](https://github.com/mila-udem)
+### [MILA](https://github.com/mila-udem)
 
-* NYU
-[Kyunghyun Cho](https://github.com/kyunghyuncho)
-[Orhan Firit](https://github.com/orhanf)
+### NYU
+- [Kyunghyun Cho](https://github.com/kyunghyuncho)
+- [Orhan Firit](https://github.com/orhanf)
 
-* CMU
+### CMU
 * [Chris Dyer](http://www.cs.cmu.edu/~cdyer/)
 * [Graham Neubig](https://github.com/neubig)
 
+### other
 * [Trevor Cohn](https://github.com/trevorcohn)
+* [Fariz Rahman](https://github.com/farizrahman4u)
+* [Yoon Kim](https://github.com/yoonkim)
 
-* Edinburgh
+
+### Edinburgh
 * [Rico Sennrich](https://github.com/rsennrich)
 * [Marcin Junczys-Dowmunt](https://github.com/emjotde)
 * Barry Haddow
 * Alexandra Birch
 
-* Stanford
+### Stanford
 * [Thang Luong](https://github.com/lmthang)
 
-* [Fariz Rahman](https://github.com/farizrahman4u)
 
-* [Yoon Kim](https://github.com/yoonkim)
-
-* University of Helsinki
+### University of Helsinki
 * [Robert Östling](https://github.com/robertostling)
