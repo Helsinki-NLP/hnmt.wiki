@@ -2,7 +2,6 @@
 
 ### NYU
 - [Kyunghyun Cho](https://github.com/kyunghyuncho)
-- [Orhan Firit](https://github.com/orhanf)
 
 ### CMU
 * [Chris Dyer](http://www.cs.cmu.edu/~cdyer/)
@@ -24,3 +23,4 @@
 * [Trevor Cohn](https://github.com/trevorcohn)
 * [Fariz Rahman](https://github.com/farizrahman4u)
 * [Yoon Kim](https://github.com/yoonkim)
+- [Orhan Firit](https://github.com/orhanf)
