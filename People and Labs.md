@@ -1,7 +1,7 @@
-### NYU
+### [NYU](https://github.com/nyu-dl/)
 - [Kyunghyun Cho](https://github.com/kyunghyuncho)
 
-### CMU
+### [CMU](https://github.com/clab)
 * [Chris Dyer](http://www.cs.cmu.edu/~cdyer/)
 * [Graham Neubig](https://github.com/neubig)
 
