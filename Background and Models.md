@@ -1,26 +1,22 @@
-### [MILA](https://github.com/mila-udem)
+# Introduction to Neural MT (by Kyunghyun Cho, May 2015)
+- [Part 1](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/)
+- [Part 2](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/)
+- [Part 3](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
 
-### NYU
-- [Kyunghyun Cho](https://github.com/kyunghyuncho)
-- [Orhan Firit](https://github.com/orhanf)
 
-### CMU
-* [Chris Dyer](http://www.cs.cmu.edu/~cdyer/)
-* [Graham Neubig](https://github.com/neubig)
+# NMT - tutorials:
 
-### Edinburgh
-* [Rico Sennrich](https://github.com/rsennrich)
-* [Marcin Junczys-Dowmunt](https://github.com/emjotde)
-* Barry Haddow
-* Alexandra Birch
+- https://sites.google.com/site/acl16nmt/
+- http://nlp.stanford.edu/projects/nmt/Luong-Cho-Manning-NMT-ACL2016-v4.pdf
+- https://github.com/nyu-dl/dl4mt-tutorial
+- https://www.tensorflow.org/versions/r0.10/tutorials/seq2seq/index.html
+- https://github.com/neubig/nmt-tips
 
-### Stanford
-* [Thang Luong](https://github.com/lmthang)
+# Background on deep learning
+- http://neuralnetworksanddeeplearning.com/
+- Deep learning in a nutshell: [core concepts](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/), [history and training](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-history-training/), [sequence learning](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-sequence-learning/)
+- [Understanding natural languages using Torch](https://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/#more-4934)
+- [speech recognition](https://devblogs.nvidia.com/parallelforall/deep-speech-accurate-speech-recognition-gpu-accelerated-deep-learning/)
 
-### University of Helsinki
-* [Robert Östling](https://github.com/robertostling)
-
-### other
-* [Trevor Cohn](https://github.com/trevorcohn)
-* [Fariz Rahman](https://github.com/farizrahman4u)
-* [Yoon Kim](https://github.com/yoonkim)
+# SMT - survey
+- https://alopez.github.io/papers/survey.pdf
