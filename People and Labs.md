@@ -25,3 +25,4 @@
 * [Fariz Rahman](https://github.com/farizrahman4u) (datalog.ai)
 * [Yoon Kim](https://github.com/yoonkim) (Harvard University)
 - [Orhan Firit](https://github.com/orhanf) (Middle East Technical University)
+- [Holger Schwenk](http://www-lium.univ-lemans.fr/~schwenk/) (now at [Facebook](https://research.facebook.com/holger-schwenk/))
