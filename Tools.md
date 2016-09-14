@@ -12,6 +12,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [lamtram](https://github.com/neubig/lamtram) | [Graham Neubig](https://github.com/neubig) | [CNN](https://github.com/clab/cnn) | |
 | [mantis](https://github.com/trevorcohn/mantis) | [Trevor Cohn](https://github.com/trevorcohn) | [CNN](https://github.com/clab/cnn) | |
 | [Nematus](https://github.com/rsennrich/nematus) | [Rico Sennrich](https://github.com/rsennrich), [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
+| [Neural Monkey](http://neural-monkey.readthedocs.io/en/latest/) | Jindřich Helcl Jindřich Libovický | [TensorFlow](https://github.com/tensorflow/tensorflow)? | released? |
 | [nmt.hybrid](https://github.com/lmthang/nmt.hybrid) | [Thang Luong](https://github.com/lmthang) | Matlab | also [word-based](https://github.com/lmthang/nmt.matlab) |
 | [Paddle](https://github.com/baidu/Paddle/tree/master/demo/seqToseq/translation) | [Baidu](https://github.com/baidu) | [Paddle](https://github.com/baidu/Paddle) | demo |
 | Keras [seq2seq](https://github.com/farizrahman4u/seq2seq) | [Fariz Rahman](https://github.com/farizrahman4u) | [Keras](https://github.com/fchollet/keras) | |
