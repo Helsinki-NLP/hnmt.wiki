@@ -23,6 +23,8 @@ for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengi
   Similar idea to Luong and Manning (2016), but using convolution rather than LSTM and applied only on the source side. The target side seems to be completely word-based.
 * [[http://aclweb.org/anthology/P/P16/P16-1162.pdf|Neural Machine Translation of Rare Words with Subword Units]] (Rico Sennrich and Barry Haddow and Alexandra Birch, ACL 2016) \\
   Using byte-pair encoding to create subword units, which can be used out-of-the-box with standard NMT models to reduce data sparsity.
+* [[http://arxiv.org/abs/1609.01704v2|Hierarchical Multiscale Recurrent Neural Networks]] (Junyoung Chung, Sungjin Ahn and Yoshua Bengio) \\
+  RNN working at multiple layers of segmentation, which are learned in an unsupervised way. Related to their [[https://www.aclweb.org/anthology/P/P16/P16-1160.pdf|ACL 2016]] paper, but with more empirical results (the ACL paper is interesting but does not show very convincing NMT results in my opinion).
 
 == Improved alignment models ==
 
