@@ -18,7 +18,7 @@
   They use a limited vocabulary but use character LSTMs instead of <UNK> tokens, both for the encoder and decoder. This works better than a purely word-based approach with heuristics for <UNK> substitution. They also find that purely character-based models work, but are slow (about three months) to train.
 * [[http://aclweb.org/anthology/P/P16/P16-1160.pdf|A Character-Level Decoder without Explicit Segmentation
 for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengio, ACL 2016) \\
-  Using a character-level decoder but subword (byte-pair encoding) encoder, which also works well. The conclusion from this, along with Luong and Manning (2016) above and Robert's experiments is that character-level encoders are difficult to train, but decoders are no problem. Chung et al. also propose a special recurrent network to capture short- and long-range dependencies, but the advantage of this seems pretty limited, although it might help for very long sentences.
+  Using a character-level decoder but subword (byte-pair encoding) encoder, which also works well. Chung et al. also propose a special recurrent network to capture short- and long-range dependencies, but the advantage of this seems pretty limited, although it might help for very long sentences.
 * [[http://aclweb.org/anthology/P/P16/P16-2058.pdf|Character-based Neural Machine Translation]] (Marta R. Costa-jussa` and Jose A. R. Fonollosa, ACL 2016) \\
   Similar idea to Luong and Manning (2016), but using convolution rather than LSTM and applied only on the source side. The target side seems to be completely word-based.
 * [[http://aclweb.org/anthology/P/P16/P16-1162.pdf|Neural Machine Translation of Rare Words with Subword Units]] (Rico Sennrich and Barry Haddow and Alexandra Birch, ACL 2016) \\
@@ -38,15 +38,16 @@ Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming
   Combines hierarchical SMT with NMT with leads to improvements over individual systems (NMT and hierarchal SMT).
 
 == Supervision at different layers ==
+
 * [[http://aclweb.org/anthology/P/P16/P16-2038.pdf|Deep multi-task learning with low level tasks supervised at lower layers]] (Anders Søgaard and Yoav Goldberg, ACL 2016) \\
-  Supervising multi-task learning with some kind of hierarchical structure at multiple layers works well, they explore it for POS tagging+supertagging, but Robert's preliminary experiments indicate that it also works for attention-based NMT where alignments from a Bayesian IBM model are used for inner-layer supervision of attention.
+  Supervising multi-task learning with some kind of hierarchical structure at multiple layers works well.
 
 == Optimization and regularization methods ==
 
 * [[http://arxiv.org/abs/1512.05287|A Theoretically Grounded Application of Dropout in Recurrent Neural Networks]] (Yarin Gal, 2015) \\
   Dropout has been very successful for regularization of different types of networks, but it has been difficult to apply to RNNs. Gal presents a method that actually works, has a theoretical foundation on variational Bayesian method (so it is sometimes referred to as "variational dropout"), and has been adopted by several people already. Drastically reduces overfitting, but comes at the cost of somewhat slower convergence. Implemented in BNAS.
 * [[http://arxiv.org/abs/1607.06450v1|Layer Normalization]] (Jimmy Lei Ba, Jamie Ryan Kiros and Geoffrey E. Hinton, 2016) \\
-  Similar to Batch Normalization, but normalizing over the nodes in a layer rather than over the same node in a minibatch. Easy to apply to recurrent networks, and Robert's experiments show that their first LSTM variant (equations 20--22) works better than the second one (equations 29--31). Combines well with variational dropout. In particular initial convergence is much faster using layer normalization, but I am not yet sure how much it affects overall performance at convergence for NMT. Implemented in BNAS.
+  Similar to Batch Normalization, but normalizing over the nodes in a layer rather than over the same node in a minibatch. Easy to apply to recurrent networks, and our experiments show that their first LSTM variant (equations 20--22) works better than the second one (equations 29--31), although there are issues with numerical stability.
 
 == Cool stuff, possibly useful ==
 
