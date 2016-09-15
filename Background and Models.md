@@ -1,16 +1,15 @@
 # Introduction to Neural MT (by Kyunghyun Cho, May 2015)
 
-- [Part 1](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/)
-- [Part 2](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/)
-- [Part 3](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
+- [Part 1: Background](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/)
+- [Part 2: Encoder-decoder architectures](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/)
+- [Part 3: Attention and more](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
 
 # NMT - tutorials:
 
-- https://sites.google.com/site/acl16nmt/
-- http://nlp.stanford.edu/projects/nmt/Luong-Cho-Manning-NMT-ACL2016-v4.pdf
-- https://github.com/nyu-dl/dl4mt-tutorial
-- https://www.tensorflow.org/versions/r0.10/tutorials/seq2seq/index.html
-- https://github.com/neubig/nmt-tips
+- [ACL 2016](https://sites.google.com/site/acl16nmt/): [slides](http://nlp.stanford.edu/projects/nmt/Luong-Cho-Manning-NMT-ACL2016-v4.pdf) (Chris Manning, Kyunghyun Cho, Thang Luong)
+- [dl4mt software and tutorial](https://github.com/nyu-dl/dl4mt-tutorial) (Kyunghyun Cho)
+- [NMT tips](https://github.com/neubig/nmt-tips) (lamtram + CNN, Graham Neubig)
+- [NMT with TensorFlow](https://www.tensorflow.org/versions/r0.10/tutorials/seq2seq/index.html)
 
 # Background on deep learning
 
