@@ -1,5 +1,12 @@
 = New publications, developments and events =
 
+== Other sources ==
+
+* [[http://www.arxiv-sanity.com/|arXiv-sanity]]
+* [[https://github.com/dennybritz/deeplearning-papernotes|Deep Learning paper notes]]
+
+== General ==
+
 * [[http://arxiv.org/abs/1608.06043|Context Gates for Neural Machine Translation]] (Zhaopeng Tu, Yang Liu, Zhengdong Lu, Xiaohua Liu, Hang Li) \\
   Context gates that control the influence of source and target context when generating words. Intuition: Content words should rely more on source language context whereas function words should look more at target language context.
 
