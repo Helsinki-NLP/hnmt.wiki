@@ -11,18 +11,22 @@
 * [Barry Haddow](http://homepages.inf.ed.ac.uk/bhaddow/)
 * [Alexandra Birch](http://homepages.inf.ed.ac.uk/abmayne/)
 
-### Stanford
+### [Stanford](http://nlp.stanford.edu/projects/nmt/)
 * [Thang Luong](https://github.com/lmthang)
 
 ### [MILA](https://github.com/mila-udem) ([University of Montreal](https://mila.umontreal.ca/en/))
 - [Dzmitry Bahdanau](https://github.com/rizar)
 
-### University of Helsinki
+### [Harvard](https://github.com/harvardnlp)
+* [Yoon Kim](https://github.com/yoonkim) (Harvard University)
+
+### Melbourne
+* [Trevor Cohn](https://github.com/trevorcohn) (University of Melbourne)
+
+### [University of Helsinki](http://blogs.helsinki.fi/language-technology/hi-nlp/crosslingual/)
 * [Robert Östling](https://github.com/robertostling)
 
 ### other
-* [Trevor Cohn](https://github.com/trevorcohn) (University of Melbourne)
 * [Fariz Rahman](https://github.com/farizrahman4u) (datalog.ai)
-* [Yoon Kim](https://github.com/yoonkim) (Harvard University)
 - [Orhan Firit](https://github.com/orhanf) (Middle East Technical University)
 - [Holger Schwenk](http://www-lium.univ-lemans.fr/~schwenk/) (now at [Facebook](https://research.facebook.com/holger-schwenk/))
