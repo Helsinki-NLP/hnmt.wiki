@@ -18,10 +18,10 @@
 - [Dzmitry Bahdanau](https://github.com/rizar)
 
 ### [Harvard](https://github.com/harvardnlp)
-* [Yoon Kim](https://github.com/yoonkim) (Harvard University)
+* [Yoon Kim](https://github.com/yoonkim)
 
 ### [Melbourne](http://people.eng.unimelb.edu.au/tcohn/team.html)
-* [Trevor Cohn](https://github.com/trevorcohn) (University of Melbourne)
+* [Trevor Cohn](https://github.com/trevorcohn)
 
 ### [University of Helsinki](http://blogs.helsinki.fi/language-technology/hi-nlp/crosslingual/)
 * [Robert Östling](https://github.com/robertostling)
