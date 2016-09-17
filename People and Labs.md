@@ -5,7 +5,7 @@
 * [Chris Dyer](http://www.cs.cmu.edu/~cdyer/)
 * [Graham Neubig](https://github.com/neubig)
 
-### Edinburgh
+### [Edinburgh](http://www.statmt.org/ued/)
 * [Rico Sennrich](https://github.com/rsennrich)
 * [Marcin Junczys-Dowmunt](https://github.com/emjotde)
 * [Barry Haddow](http://homepages.inf.ed.ac.uk/bhaddow/)
