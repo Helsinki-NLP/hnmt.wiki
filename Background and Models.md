@@ -19,6 +19,7 @@
 - [Understanding natural languages using Torch](https://devblogs.nvidia.com/parallelforall/understanding-natural-language-deep-neural-networks-using-torch/#more-4934)
 - [speech recognition](https://devblogs.nvidia.com/parallelforall/deep-speech-accurate-speech-recognition-gpu-accelerated-deep-learning/)
 - http://deeplearning.net [reading list](http://deeplearning.net/reading-list/), [software](http://deeplearning.net/software_links/), [research groups](http://deeplearning.net/deep-learning-research-groups-and-labs/)
+- [training, interpreting seq2seq models](https://github.com/harvardnlp/seq2seq-talk/blob/master/slides.pdf)
 
 # Links
 
