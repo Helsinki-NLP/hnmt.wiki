@@ -18,4 +18,5 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | Keras [seq2seq](https://github.com/farizrahman4u/seq2seq) | [Fariz Rahman](https://github.com/farizrahman4u) | [Keras](https://github.com/fchollet/keras) | |
 | TensorFlow [seq2seq](https://www.tensorflow.org/versions/master/tutorials/seq2seq/index.html) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | MT demo |
 | [seq2seq-attn](https://github.com/harvardnlp/seq2seq-attn) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | |
+| [nmt-android](https://github.com/harvardnlp/nmt-android) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | NMT for Android|
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
