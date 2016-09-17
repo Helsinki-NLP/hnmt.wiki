@@ -20,7 +20,7 @@
 ### [Harvard](https://github.com/harvardnlp)
 * [Yoon Kim](https://github.com/yoonkim) (Harvard University)
 
-### Melbourne
+### [Melbourne](http://people.eng.unimelb.edu.au/tcohn/team.html)
 * [Trevor Cohn](https://github.com/trevorcohn) (University of Melbourne)
 
 ### [University of Helsinki](http://blogs.helsinki.fi/language-technology/hi-nlp/crosslingual/)
