@@ -9,7 +9,7 @@
 
 * [[http://arxiv.org/abs/1608.06043|Context Gates for Neural Machine Translation]] (Zhaopeng Tu, Yang Liu, Zhengdong Lu, Xiaohua Liu, Hang Li) \\
   Context gates that control the influence of source and target context when generating words. Intuition: Content words should rely more on source language context whereas function words should look more at target language context.
-* [[http://arxiv.org/abs/1601.04811|Modeling Coverage for Neural Machine Translation] (Zhaopeng Tu, Zhengdong Lu, Yang Liu, Xiaohua Liu, Hang Li) \\
+* [[http://arxiv.org/abs/1601.04811|Modeling Coverage for Neural Machine Translation]] (Zhaopeng Tu, Zhengdong Lu, Yang Liu, Xiaohua Liu, Hang Li) \\
   Add a coverage vector to keep track of the attention history to avoid under- and over-translation.
 
 == Multilingual Models ==
