@@ -23,6 +23,9 @@
 ### [Melbourne](http://people.eng.unimelb.edu.au/tcohn/team.html)
 * [Trevor Cohn](https://github.com/trevorcohn)
 
+### [Huawei / Noah's Ark Lab](http://www.noahlab.com.hk/topics/DeepLearning4NLP)
+* [Zhaopeng Tu](http://www.zptu.net)
+
 ### [University of Helsinki](http://blogs.helsinki.fi/language-technology/hi-nlp/crosslingual/)
 * [Robert Östling](https://github.com/robertostling)
 
@@ -30,3 +33,4 @@
 * [Fariz Rahman](https://github.com/farizrahman4u) (datalog.ai)
 - [Orhan Firit](https://github.com/orhanf) (Middle East Technical University)
 - [Holger Schwenk](http://www-lium.univ-lemans.fr/~schwenk/) (now at [Facebook](https://research.facebook.com/holger-schwenk/))
+* [Yang Liu](http://nlp.csai.tsinghua.edu.cn/~ly/) (Tsinghua University)
