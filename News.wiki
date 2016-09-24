@@ -23,6 +23,8 @@
 
 == Subword and character based methods ==
 
+* [[https://arxiv.org/pdf/1608.04738v2.pdf|An Efficient Character-Level Neural Machine Translation]] (Shenjian Zhao, Zhihua Zhang)\\
+  Sample source sequence before encoding, resample after decoding. Implemented in [[https://github.com/swordyork/dcnmt|Blocks]]
 * [[http://aclweb.org/anthology/P/P16/P16-1100.pdf|Achieving Open Vocabulary Neural Machine Translation with Hybrid Word-Character Models]] (Minh-Thang Luong and Christopher D. Manning, ACL 2016) \\
   They use a limited vocabulary but use character LSTMs instead of <UNK> tokens, both for the encoder and decoder. This works better than a purely word-based approach with heuristics for <UNK> substitution. They also find that purely character-based models work, but are slow (about three months) to train.
 * [[http://aclweb.org/anthology/P/P16/P16-1160.pdf|A Character-Level Decoder without Explicit Segmentation
@@ -68,3 +70,4 @@ Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming
 == Events ==
 
 * [[http://ufal.mff.cuni.cz/mtm16/projects.html|Neural MT Marathon]] in Prague
+* [[http://blogs.helsinki.fi/language-technology/news/finmt-2016/|FINMT 2016]] in Helsinki
