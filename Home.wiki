@@ -3,7 +3,7 @@
 This is a Wiki to keep information and links about neural machine translation. [[https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/|Here]] is a nice introduction to Neural MT by Kyunghyun Cho from 2015 and [[http://104.131.78.120|here]] is an on-line demo from the Montreal team. Found an interesting paper, event or conference? Link to it in the news page, with a short summary!
 
 * [[News]]
-* [[Background and Models]]
+* [[Background]]
 * [[Tools]]
 * [[People and Labs]]
 * [[Interesting translations]]
