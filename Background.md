@@ -4,12 +4,16 @@
 - [Part 2: Encoder-decoder architectures](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/)
 - [Part 3: Attention and more](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
 
-# NMT - tutorials:
+# NMT - tutorials
 
 - [ACL 2016](https://sites.google.com/site/acl16nmt/): [slides](http://nlp.stanford.edu/projects/nmt/Luong-Cho-Manning-NMT-ACL2016-v4.pdf) (Chris Manning, Kyunghyun Cho, Thang Luong)
 - [dl4mt software and tutorial](https://github.com/nyu-dl/dl4mt-tutorial) (Kyunghyun Cho)
 - [NMT tips](https://github.com/neubig/nmt-tips) (lamtram + CNN, Graham Neubig)
 - [NMT with TensorFlow](https://www.tensorflow.org/versions/r0.10/tutorials/seq2seq/index.html)
+
+# References
+
+... should add essential references here ...
 
 # Background on deep learning
 
