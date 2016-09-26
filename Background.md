@@ -13,7 +13,8 @@
 
 # References
 
-... should add essential references here ...
+- ... should add essential references here ...
+- [Publication list at the SMT Research Survey](http://www.statmt.org/survey/Topic/NeuralNetworkModels)
 
 # Background on deep learning
 
