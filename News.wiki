@@ -47,6 +47,8 @@ Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming
 
 == Hybrid models (in whatever sense) ==
 
+* [[https://arxiv.org/pdf/1606.01792v1.pdf|Neural Machine Translation with External Phrase Memory]], (Yaohua Tang, Fandong Meng, Zhengdong Lu, Hang Li, Philip L.H. Yu) \\
+Neural machine translation with a phrase memory. Incorporates phrase pairs in symbolic form, mined from corpus or specified by human experts
 * [[https://arxiv.org/pdf/1605.04569.pdf|Syntactically Guided Neural Machine Translation]] (Felix Stahlberg, Eva Hasler, Aurelien Waite and Bill Byrne) \\
   Combines hierarchical SMT with NMT with leads to improvements over individual systems (NMT and hierarchal SMT).
 
