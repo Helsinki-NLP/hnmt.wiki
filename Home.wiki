@@ -5,6 +5,7 @@ This is a Wiki to keep information and links about neural machine translation. [
 * [[News]]
 * [[Background]]
 * [[Tools]]
+* [[Practical tutorials and code]]
 * [[People and Labs]]
 * [[Interesting translations]]
 ** Partly entertainment, but hopefully also insights into what NMT systems can do.
