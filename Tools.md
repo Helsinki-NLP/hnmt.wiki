@@ -28,11 +28,12 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 
 # General Frameworks #
 
+* [Brainstorm](https://github.com/IDSIA/brainstorm)
 * [Dynet/CNN](https://github.com/clab/cnn)
+* [TensorFlow](https://github.com/tensorflow/tensorflow)
 * [Theano](https://github.com/Theano/Theano)
     * [Blocks](https://github.com/mila-udem/blocks)
     * [Keras](https://keras.io)
     * [Lasagne](https://github.com/Lasagne/Lasagne)
     * [NNBlocks](https://github.com/NNBlocks/NNBlocks)
-* [TensorFlow](https://github.com/tensorflow/tensorflow)
 * [Torch](https://github.com/torch/distro)
