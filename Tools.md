@@ -26,7 +26,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
 
 
-# General Frameworks #
+# General Deep Learning Frameworks #
 
 * [Brainstorm](https://github.com/IDSIA/brainstorm)
 * [Dynet/CNN](https://github.com/clab/cnn)
