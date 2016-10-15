@@ -24,3 +24,15 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [nmt-android](https://github.com/harvardnlp/nmt-android) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | NMT for Android|
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
+
+
+# General Frameworks #
+
+* [Dynet/CNN](https://github.com/clab/cnn)
+* [Theano](https://github.com/Theano/Theano)
+    * [Blocks](https://github.com/mila-udem/blocks)
+    * [Keras](https://keras.io)
+    * [Lasagne](https://github.com/Lasagne/Lasagne)
+    * [NNBlocks](https://github.com/NNBlocks/NNBlocks)
+* [TensorFlow](https://github.com/tensorflow/tensorflow)
+* [Torch](https://github.com/torch/distro)
