@@ -1,10 +1,5 @@
 # A collection of tutorials and code snippets #
 
-## General introductions ##
-
-* a small [tutorial](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.html) to get started with eras ([as iPython notebook](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.ipynb))
-
-
 ## Theano-based NMT ##
 
 * [dl4mt software and tutorial](https://github.com/nyu-dl/dl4mt-tutorial) (Kyunghyun Cho)
@@ -15,3 +10,10 @@
 
 - [NMT tips](https://github.com/neubig/nmt-tips) (lamtram + CNN, Graham Neubig)
 - [NMT with TensorFlow](https://www.tensorflow.org/versions/r0.10/tutorials/seq2seq/index.html)
+
+
+## General introductions ##
+
+* a small [tutorial](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.html) to get started with eras ([as iPython notebook](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.ipynb))
+* [Recurrent Neural Networks tutorial](http://deeplearning.net/tutorial/rnnslu.html)
+* [LSTM tutorial](http://deeplearning.net/tutorial/lstm.html) with Theano
