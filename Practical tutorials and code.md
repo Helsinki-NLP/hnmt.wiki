@@ -15,5 +15,6 @@
 ## General introductions ##
 
 * a small [tutorial](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.html) to get started with eras ([as iPython notebook](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.ipynb))
-* [Recurrent Neural Networks tutorial](http://deeplearning.net/tutorial/rnnslu.html)
-* [LSTM tutorial](http://deeplearning.net/tutorial/lstm.html) with Theano
+* [Deep Learning Tutorials](http://deeplearning.net/tutorial/index.html)
+    * [Recurrent Neural Networks tutorial](http://deeplearning.net/tutorial/rnnslu.html)
+    * [LSTM tutorial](http://deeplearning.net/tutorial/lstm.html) (for Sentiment Analyses)
