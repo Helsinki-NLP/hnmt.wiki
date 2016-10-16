@@ -2,8 +2,8 @@
 
 ## Theano-based NMT ##
 
-* [dl4mt software and tutorial](https://github.com/nyu-dl/dl4mt-tutorial) (Kyunghyun Cho)
 * [getting started with BNAS and HNMT](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/nmt.html) ([as iPython notebook](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/hnmt.ipynb))
+* [dl4mt software and tutorial](https://github.com/nyu-dl/dl4mt-tutorial) (Kyunghyun Cho)
 
 
 ## Other frameworks ##
