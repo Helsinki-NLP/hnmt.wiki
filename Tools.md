@@ -1,3 +1,17 @@
+# General Deep Learning Frameworks #
+
+* [Brainstorm](https://github.com/IDSIA/brainstorm) (IDSIA)
+* [Dynet/CNN](https://github.com/clab/cnn) (CMU)
+* [Paddle](https://github.com/baidu/Paddle) (Baidu)
+* [TensorFlow](https://github.com/tensorflow/tensorflow) (Google)
+    * [Keras](https://keras.io)
+* [Theano](https://github.com/Theano/Theano) (MILA and others)
+    * [Blocks](https://github.com/mila-udem/blocks)
+    * [Keras](https://keras.io)
+    * [Lasagne](https://github.com/Lasagne/Lasagne)
+    * [NNBlocks](https://github.com/NNBlocks/NNBlocks)
+* [Torch](https://github.com/torch/distro) (IDIAP/Facebook and others)
+
 # Neural Machine Translation Implementations
 
 A list of NMT implementations based on https://github.com/jonsafari/nmt-list
@@ -24,16 +38,3 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [nmt-android](https://github.com/harvardnlp/nmt-android) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | NMT for Android|
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
-
-
-# General Deep Learning Frameworks #
-
-* [Brainstorm](https://github.com/IDSIA/brainstorm)
-* [Dynet/CNN](https://github.com/clab/cnn)
-* [TensorFlow](https://github.com/tensorflow/tensorflow)
-* [Theano](https://github.com/Theano/Theano)
-    * [Blocks](https://github.com/mila-udem/blocks)
-    * [Keras](https://keras.io)
-    * [Lasagne](https://github.com/Lasagne/Lasagne)
-    * [NNBlocks](https://github.com/NNBlocks/NNBlocks)
-* [Torch](https://github.com/torch/distro)
