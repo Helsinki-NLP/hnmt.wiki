@@ -25,6 +25,8 @@ Various details about Google's NMT model
 
 == Subword and character based methods ==
 
+* [[https://arxiv.org/abs/1610.03017|Fully Character-Level Neural Machine Translation without Explicit Segmentation]] (Jason Lee, Kyunghyun Cho, Thomas Hofmann)\\
+  Character-to-character model with convolutions on the source side to reduce sequence length. They also train with multiple languages by just mixing source sentences from different languages into each minibatch, so the network implicitly learns to identify the language.
 * [[https://arxiv.org/pdf/1608.04738v2.pdf|An Efficient Character-Level Neural Machine Translation]] (Shenjian Zhao, Zhihua Zhang)\\
   Sample source sequence before encoding, resample after decoding. Implemented in [[https://github.com/swordyork/dcnmt|Blocks]]
 * [[http://aclweb.org/anthology/P/P16/P16-1100.pdf|Achieving Open Vocabulary Neural Machine Translation with Hybrid Word-Character Models]] (Minh-Thang Luong and Christopher D. Manning, ACL 2016) \\
