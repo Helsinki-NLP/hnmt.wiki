@@ -48,6 +48,8 @@ Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming
   Extensions to the basic attention mechanisms that do not assume independence between alignment links (like IBM model 1), using a recurrent attention state.
 * [[http://aclweb.org/anthology/N/N16/N16-1102.pdf|Incorporating Structural Alignment Biases into an Attentional Neural Translation Model]] (Trevor Cohn, Cong Duy Vu Hoang, Ekaterina Vymolova, Kaisheng Yao, Chris Dyer and Gholamreza Haffari, NAACL 2016) \\
   Another approach that borrow ideas from the higher IBM models into attention models for NMT. After skimming through, it seems like they are simply feeding the kind of statistics IBM models use (jump lengths, fertility, etc.) directly into the attention subnetwork.
+* [[http://www.ijcai.org/Proceedings/16/Papers/392.pdf|Agreement-Based Joint Training for Bidirectional Attention-Based Neural Machine Translation]] (Yong Cheng, Shiqi Shen, Zhongjun He, Wei He, Hua Wu+, Maosong Sun, Yang Liu)\\
+Agreement between attention-based alignment in different directions
 
 == Hybrid models (in whatever sense) ==
 
