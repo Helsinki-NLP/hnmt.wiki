@@ -55,6 +55,9 @@ Attention-based Encoder-Decoder NMT Model]](Shi Feng, Shujie Liu, Mu Li and Ming
 Neural machine translation with a phrase memory. Incorporates phrase pairs in symbolic form, mined from corpus or specified by human experts
 * [[https://arxiv.org/pdf/1605.04569.pdf|Syntactically Guided Neural Machine Translation]] (Felix Stahlberg, Eva Hasler, Aurelien Waite and Bill Byrne) \\
   Combines hierarchical SMT with NMT with leads to improvements over individual systems (NMT and hierarchal SMT).
+* [[https://arxiv.org/pdf/1606.02006v2.pdf|Incorporating Discrete Translation Lexicons into Neural Machine Translation]] (Philip Arthur, Graham Neubig, Satoshi Nakamura) \\
+Use discrete translation lexicons in neural MT
+
 
 == Supervision at different layers ==
 
