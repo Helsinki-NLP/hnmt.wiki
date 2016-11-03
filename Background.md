@@ -3,6 +3,7 @@
 - [Part 1: Background](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-with-gpus/)
 - [Part 2: Encoder-decoder architectures](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-2/)
 - [Part 3: Attention and more](https://devblogs.nvidia.com/parallelforall/introduction-neural-machine-translation-gpus-part-3/)
+- [Lecture notes from a course on natural language understanding with distributed representations](https://github.com/nyu-dl/NLP_DL_Lecture_Note)
 
 # NMT - tutorials
 
