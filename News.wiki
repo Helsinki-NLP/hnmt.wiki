@@ -16,6 +16,9 @@ Various details about Google's NMT model
 
 == Multilingual Models ==
 
+* [[https://arxiv.org/pdf/1611.04558v1.pdf|Google's Multilingual Neural Machine Translation System:
+Enabling Zero-Shot Translation]] (Melvin Johnson, Mike Schuster, Quoc V. Le, Maxim Krikun, Yonghui Wu, Zhifeng Chen, Nikhil Thorat, Fernanda Viégas, Martin Wattenberg, Greg Corrado, Macduff Hughes, Jeffrey Dean) \\
+   Multilingual translation by simply adding a language selection token to the training data, and sharing all other parameters.
 * [[https://arxiv.org/abs/1601.01073|Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism]] (Orhan Firat, Kyunghyun Cho, Yoshua Bengio) \\
   They go beyond Dong et al. (2015) below, using many-to-many translation. While the number of parameters is linear in the number of languages, as far as I can tell the computational complexity is still quadratic, so it would be challenging with Europarl and out of the question with the Bible corpus.
 * [[http://arxiv.org/abs/1511.06114|Multi-task Sequence to Sequence Learning]]
