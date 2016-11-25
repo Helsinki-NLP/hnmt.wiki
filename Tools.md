@@ -4,6 +4,7 @@
 * [Dynet/CNN](https://github.com/clab/cnn) (CMU)
 * [Paddle](https://github.com/baidu/Paddle) (Baidu)
 * [NLPnet](https://github.com/erickrf/nlpnet)
+* [MXnet](http://mxnet.io) influenced by [cxxnet](https://github.com/dmlc/cxxnet), [minerva](https://github.com/dmlc/minerva) and [purine2](https://github.com/purine/purine2)
 * [TensorFlow](https://github.com/tensorflow/tensorflow) (Google)
     * [Keras](https://keras.io)
     * [NeuralMonkey](https://github.com/ufal/neuralmonkey)
