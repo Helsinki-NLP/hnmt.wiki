@@ -1,10 +1,17 @@
 # General Deep Learning Frameworks #
 
 * [Brainstorm](https://github.com/IDSIA/brainstorm) (IDSIA)
+* [Caffe](http://caffe.berkeleyvision.org) (Berkeley)
+* [Chainer](http://chainer.org)
+* [CNTK](https://github.com/microsoft/cntk) (Microsoft)
+* [Deeplearning4j](https://deeplearning4j.org) (Java)
 * [Dynet/CNN](https://github.com/clab/cnn) (CMU)
-* [Paddle](https://github.com/baidu/Paddle) (Baidu)
+* [Kaldi](https://github.com/kaldi-asr/kaldi) (speech recognition)
+* [Leaf](https://github.com/autumnai/leaf) (ML framework)
 * [NLPnet](https://github.com/erickrf/nlpnet)
 * [MXnet](http://mxnet.io) influenced by [cxxnet](https://github.com/dmlc/cxxnet), [minerva](https://github.com/dmlc/minerva) and [purine2](https://github.com/purine/purine2)
+* [Paddle](https://github.com/baidu/Paddle) (Baidu)
+* [OpenNN](http://opennn.net)
 * [TensorFlow](https://github.com/tensorflow/tensorflow) (Google)
     * [Keras](https://keras.io)
     * [NeuralMonkey](https://github.com/ufal/neuralmonkey)
@@ -15,6 +22,8 @@
     * [Lasagne](https://github.com/Lasagne/Lasagne)
     * [NNBlocks](https://github.com/NNBlocks/NNBlocks)
 * [Torch](https://github.com/torch/distro) (IDIAP/Facebook and others)
+
+A [comparison of deep learning software at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software).
 
 # Neural Machine Translation Implementations
 
