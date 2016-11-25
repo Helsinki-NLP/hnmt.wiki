@@ -1,4 +1,4 @@
-# General Deep Learning Frameworks #
+# General Deep Learning Frameworks and Libraries #
 
 * [Brainstorm](https://github.com/IDSIA/brainstorm) (IDSIA)
 * [Caffe](http://caffe.berkeleyvision.org) (Berkeley)
