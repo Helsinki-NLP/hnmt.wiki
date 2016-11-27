@@ -23,3 +23,4 @@
     * [Vector representations](https://www.tensorflow.org/versions/master/tutorials/word2vec/index.html)
     * [RNN tutorial](https://www.tensorflow.org/versions/master/tutorials/recurrent/index.html)
     * [seq2seq tutorial](https://www.tensorflow.org/versions/master/tutorials/seq2seq/index.html)
+* [Get started with Deep Learning](https://developer.nvidia.com/deep-learning-getting-started) - links to software, hardware and tutorials/courses
