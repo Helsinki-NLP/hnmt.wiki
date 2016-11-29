@@ -15,6 +15,7 @@
 # References
 
 - ... should add essential references here ...
+- [Describing Multimedia Content using Attention-based Encoder–Decoder Networks](https://arxiv.org/pdf/1507.01053.pdf) (Kyunghyun Cho, Aaron Courville, Yoshua Bengio, 2015)
 - [Publication list at the SMT Research Survey](http://www.statmt.org/survey/Topic/NeuralNetworkModels)
 
 # Background on deep learning
