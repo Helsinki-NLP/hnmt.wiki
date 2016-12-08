@@ -20,6 +20,8 @@
 
 # Background on deep learning
 
+- [Yoav Goldberg's Primer on NN models for NLP](http://u.cs.biu.ac.il/~yogo/nnlp.pdf)
+- [Kyunghyung Cho's Lecture Notes on NLU with distributed representations](https://arxiv.org/abs/1511.07916)
 - [The deep learning book](http://www.deeplearningbook.org)
 - http://neuralnetworksanddeeplearning.com/
 - Deep learning in a nutshell: [core concepts](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/), [history and training](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-history-training/), [sequence learning](https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-sequence-learning/)
