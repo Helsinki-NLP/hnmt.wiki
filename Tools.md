@@ -37,6 +37,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [DCNMT](https://github.com/swordyork/dcnmt) | [https://github.com/SwordYork](Sword York) | [Theano](https://github.com/Theano/Theano) | based on [Blocks](https://github.com/mila-udem/blocks) |
 | [groundhog](https://github.com/lisa-groundhog/GroundHog/tree/master/experiments/nmt) | [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | discontinued |
 | [HNMT](https://github.com/robertostling/hnmt) | [Robert Östling](https://github.com/robertostling) | [Theano](https://github.com/Theano/Theano) | [BNAS](https://github.com/robertostling/bnas) |
+| [Kyoto NMT](https://github.com/fabiencro/knmt) | [fabiencro](https://github.com/fabiencro) | [Chainer](http://chainer.org/) | |
 | [lamtram](https://github.com/neubig/lamtram) | [Graham Neubig](https://github.com/neubig) | [Dynet/CNN](https://github.com/clab/cnn) | |
 | [mantis](https://github.com/trevorcohn/mantis) | [Trevor Cohn](https://github.com/trevorcohn) | [Dynet/CNN](https://github.com/clab/cnn) | |
 | [Nematus](https://github.com/rsennrich/nematus) | [Rico Sennrich](https://github.com/rsennrich), [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
