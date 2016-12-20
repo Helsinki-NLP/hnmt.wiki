@@ -45,6 +45,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [nmt.hybrid](https://github.com/lmthang/nmt.hybrid) | [Thang Luong](https://github.com/lmthang) | Matlab | also [word-based](https://github.com/lmthang/nmt.matlab) |
 | [NMT](https://github.com/tuzhaopeng/NMT) | [Zhaopeng Tu](http://www.zptu.net) | [Theano](https://github.com/Theano/Theano) | based on [groundhog](https://github.com/lisa-groundhog/GroundHog) |
 | [NMT-Coverage](https://github.com/tuzhaopeng/NMT-Coverage) | [Zhaopeng Tu](http://www.zptu.net) | [Theano](https://github.com/Theano/Theano) | based on [groundhog](https://github.com/lisa-groundhog/GroundHog) |
+| [OpenNMT](http://opennmt.net/) | [Yoon Kim](http://www.people.fas.harvard.edu/~yoonkim/) | [Torch](http://torch.ch) | [SYSTRAN's Pure NMT](https://demo-pnmt.systran.net/production#/translation)  |
 | [Paddle](https://github.com/baidu/Paddle/tree/master/demo/seqToseq/translation) | [Baidu](https://github.com/baidu) | [Paddle](https://github.com/baidu/Paddle) | demo |
 | Keras [seq2seq](https://github.com/farizrahman4u/seq2seq) | [Fariz Rahman](https://github.com/farizrahman4u) | [Keras](https://github.com/fchollet/keras) | |
 | TensorFlow [seq2seq](https://www.tensorflow.org/versions/master/tutorials/seq2seq/index.html) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | MT demo |
