@@ -9,6 +9,7 @@
 
 * [[https://arxiv.org/pdf/1609.08144v1.pdf|Google’s Neural Machine Translation System]] (Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V. Le, Mohammad Norouzi)\\
 Various details about Google's NMT model
+* [[https://arxiv.org/pdf/1610.05540v1.pdf|SYSTRAN's Pure NMT]] \\ A system based on Torch and the Harvard NMT implementation
 * [[http://arxiv.org/abs/1608.06043|Context Gates for Neural Machine Translation]] (Zhaopeng Tu, Yang Liu, Zhengdong Lu, Xiaohua Liu, Hang Li) \\
   Context gates that control the influence of source and target context when generating words. Intuition: Content words should rely more on source language context whereas function words should look more at target language context. ([[https://github.com/tuzhaopeng/NMT|code available here]])
 * [[http://arxiv.org/abs/1601.04811|Modeling Coverage for Neural Machine Translation]] (Zhaopeng Tu, Zhengdong Lu, Yang Liu, Xiaohua Liu, Hang Li) \\
