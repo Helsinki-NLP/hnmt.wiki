@@ -51,6 +51,6 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | TensorFlow [seq2seq](https://www.tensorflow.org/versions/master/tutorials/seq2seq/index.html) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | MT demo |
 | [seq2seq-attn](https://github.com/harvardnlp/seq2seq-attn) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | |
 | [nmt-android](https://github.com/harvardnlp/nmt-android) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | NMT for Android|
-| [SGNMT]{https://github.com/ucam-smt/sgnmt} | [Cambridge](https://github.com/ucam-smt) | [Blocks](https://github.com/mila-udem/blocks), [Theano](https://github.com/Theano/Theano), [TensorFlow](https://github.com/tensorflow/tensorflow) | |
+| [SGNMT](https://github.com/ucam-smt/sgnmt) | [Cambridge](https://github.com/ucam-smt) | [Blocks](https://github.com/mila-udem/blocks), [Theano](https://github.com/Theano/Theano), [TensorFlow](https://github.com/tensorflow/tensorflow) | |
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
