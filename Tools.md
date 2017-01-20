@@ -22,6 +22,7 @@
     * [Lasagne](https://github.com/Lasagne/Lasagne)
     * [NNBlocks](https://github.com/NNBlocks/NNBlocks)
 * [Torch](https://github.com/torch/distro) (IDIAP/Facebook and others)
+    * [PyTorch](https://github.com/pytorch/pytorch)
 
 A [comparison of deep learning software at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software).
 
