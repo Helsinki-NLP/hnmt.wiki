@@ -59,6 +59,8 @@ Agreement between attention-based alignment in different directions
 
 == Hybrid models (in whatever sense) ==
 
+* [[http://aclweb.org/anthology/C/C16/C16-1172.pdf|Pre-Translation for Neural Machine Translation]], (Jan Niehues, Eunah Cho, Thanh-Le Ha and Alex Waibel)\\
+Translate training data using PB-SMT and feed this into a neural system: The system learns to use phrase-based translation as additional information when translating source language sentences.
 * [[https://arxiv.org/pdf/1606.01792v1.pdf|Neural Machine Translation with External Phrase Memory]], (Yaohua Tang, Fandong Meng, Zhengdong Lu, Hang Li, Philip L.H. Yu) \\
 Neural machine translation with a phrase memory. Incorporates phrase pairs in symbolic form, mined from corpus or specified by human experts
 * [[https://arxiv.org/pdf/1605.04569.pdf|Syntactically Guided Neural Machine Translation]] (Felix Stahlberg, Eva Hasler, Aurelien Waite and Bill Byrne) \\
