@@ -1,3 +1,11 @@
+# Other Lists of Links #
+
+* [Awesome RNNs](https://github.com/kjw0612/awesome-rnn)
+* [Awesome deep learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
+* A [comparison of deep learning software at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software).
+* [Neural network papers](https://github.com/robertsdionne/neural-network-papers)
+* [Torch tutorials](https://github.com/carpedm20/awesome-torch) and [learning torch](https://github.com/chetannaik/learning_torch)
+
 # General Deep Learning Frameworks and Libraries #
 
 * [Brainstorm](https://github.com/IDSIA/brainstorm) (IDSIA)
@@ -24,7 +32,6 @@
 * [Torch](https://github.com/torch/distro) (IDIAP/Facebook and others)
     * [PyTorch](https://github.com/pytorch/pytorch)
 
-A [comparison of deep learning software at Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software).
 
 # Neural Machine Translation Implementations
 
