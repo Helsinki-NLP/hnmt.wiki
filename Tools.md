@@ -51,6 +51,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [Nematus](https://github.com/rsennrich/nematus) | [Rico Sennrich](https://github.com/rsennrich), [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
 | [Neural Monkey](https://github.com/ufal/neuralmonkey) | Jindřich Helcl Jindřich Libovický | [TensorFlow](https://github.com/tensorflow/tensorflow) | [doc](http://neural-monkey.readthedocs.io/en/latest/), [tutorial](http://neural-monkey.readthedocs.io/en/latest/tutorial.html) |
 | [nmt.hybrid](https://github.com/lmthang/nmt.hybrid) | [Thang Luong](https://github.com/lmthang) | Matlab | also [word-based](https://github.com/lmthang/nmt.matlab) |
+| [nmtpy](https://github.com/lium-lst/nmtpy) | [LIUM](https://github.com/lium-lst) | [Theano](https://github.com/Theano/Theano) |  |
 | [NMT](https://github.com/tuzhaopeng/NMT) | [Zhaopeng Tu](http://www.zptu.net) | [Theano](https://github.com/Theano/Theano) | based on [groundhog](https://github.com/lisa-groundhog/GroundHog) |
 | [NMT-Coverage](https://github.com/tuzhaopeng/NMT-Coverage) | [Zhaopeng Tu](http://www.zptu.net) | [Theano](https://github.com/Theano/Theano) | based on [groundhog](https://github.com/lisa-groundhog/GroundHog) |
 | [NMTkit](https://github.com/odashi/nmtkit) | [Yusuke Oda](https://github.com/odashi) | [DyNet](https://github.com/clab/dynet) | |
