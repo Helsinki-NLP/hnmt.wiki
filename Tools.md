@@ -39,6 +39,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 
 | Software | Who | Backend | Comments |
 | -------- | --- | ------- | -------- |
+| [attention is all you need](https://github.com/soskek/attention_is_all_you_need) | [Sosuke Kobayashi](https://soskek.github.io) | [Chainer](https://github.com/chainer/chainer/) | implementation of [transformer model](https://arxiv.org/abs/1706.03762) |
 | [AmuNMT decoder](https://github.com/emjotde/amunmt) | [Marcin Junczys-Dowmunt](https://github.com/emjotde) | Custom | compatible with Nematus models |
 | [Blocks](https://github.com/mila-udem/blocks) [NMT](https://github.com/mila-udem/blocks-examples/tree/master/machine_translation) | [MILA](https://github.com/mila-udem) | [Theano](https://github.com/Theano/Theano) | [docs](http://blocks.readthedocs.io) |
 | [dl4mt-tutorial](https://github.com/nyu-dl/dl4mt-tutorial) | [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
