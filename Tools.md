@@ -49,7 +49,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [Kyoto NMT](https://github.com/fabiencro/knmt) | [fabiencro](https://github.com/fabiencro) | [Chainer](http://chainer.org/) | |
 | [lamtram](https://github.com/neubig/lamtram) | [Graham Neubig](https://github.com/neubig) | [Dynet/CNN](https://github.com/clab/cnn) | |
 | [mantis](https://github.com/trevorcohn/mantis) | [Trevor Cohn](https://github.com/trevorcohn) | [Dynet/CNN](https://github.com/clab/cnn) | |
-| [ModernMT](https://github.com/ModernMT/MMT} | [David Caroselli](https://github.com/davidecaroselli) | | |
+| [ModernMT](https://github.com/ModernMT/MMT) | [David Caroselli](https://github.com/davidecaroselli) | | |
 | [Nematus](https://github.com/rsennrich/nematus) | [Rico Sennrich](https://github.com/rsennrich), [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
 | [Neural Monkey](https://github.com/ufal/neuralmonkey) | Jindřich Helcl Jindřich Libovický | [TensorFlow](https://github.com/tensorflow/tensorflow) | [doc](http://neural-monkey.readthedocs.io/en/latest/), [tutorial](http://neural-monkey.readthedocs.io/en/latest/tutorial.html) |
 | [nmt.hybrid](https://github.com/lmthang/nmt.hybrid) | [Thang Luong](https://github.com/lmthang) | Matlab | also [word-based](https://github.com/lmthang/nmt.matlab) |
