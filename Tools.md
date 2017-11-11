@@ -49,6 +49,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [Kyoto NMT](https://github.com/fabiencro/knmt) | [fabiencro](https://github.com/fabiencro) | [Chainer](http://chainer.org/) | |
 | [lamtram](https://github.com/neubig/lamtram) | [Graham Neubig](https://github.com/neubig) | [Dynet/CNN](https://github.com/clab/cnn) | |
 | [mantis](https://github.com/trevorcohn/mantis) | [Trevor Cohn](https://github.com/trevorcohn) | [Dynet/CNN](https://github.com/clab/cnn) | |
+| [ModernMT](https://github.com/ModernMT/MMT} | [David Caroselli](https://github.com/davidecaroselli) | | |
 | [Nematus](https://github.com/rsennrich/nematus) | [Rico Sennrich](https://github.com/rsennrich), [Kyunghyun Cho](https://github.com/kyunghyuncho), [Orhan Firat](https://github.com/orhanf) | [Theano](https://github.com/Theano/Theano) | |
 | [Neural Monkey](https://github.com/ufal/neuralmonkey) | Jindřich Helcl Jindřich Libovický | [TensorFlow](https://github.com/tensorflow/tensorflow) | [doc](http://neural-monkey.readthedocs.io/en/latest/), [tutorial](http://neural-monkey.readthedocs.io/en/latest/tutorial.html) |
 | [nmt.hybrid](https://github.com/lmthang/nmt.hybrid) | [Thang Luong](https://github.com/lmthang) | Matlab | also [word-based](https://github.com/lmthang/nmt.matlab) |
@@ -64,5 +65,6 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [nmt-android](https://github.com/harvardnlp/nmt-android) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | NMT for Android|
 | [SGNMT](https://github.com/ucam-smt/sgnmt) | [Cambridge](https://github.com/ucam-smt) | [Blocks](https://github.com/mila-udem/blocks), [Theano](https://github.com/Theano/Theano), [TensorFlow](https://github.com/tensorflow/tensorflow) | |
 | [sockeye](https://github.com/awslabs/sockeye) | [awslabs](https://github.com/awslabs) | [mxnet](https://github.com/apache/incubator-mxnet) | |
+| [tensor2tensor](https://github.com/tensorflow/tensor2tensor) | Google [TensorFlow](https://github.com/tensorflow/tensorflow) | |
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
