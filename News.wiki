@@ -50,6 +50,10 @@ for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengi
 * [[http://arxiv.org/abs/1609.01704v2|Hierarchical Multiscale Recurrent Neural Networks]] (Junyoung Chung, Sungjin Ahn and Yoshua Bengio) \\
   RNN working at multiple layers of segmentation, which are learned in an unsupervised way. Related to their [[https://www.aclweb.org/anthology/P/P16/P16-1160.pdf|ACL 2016]] paper, but with more empirical results (the ACL paper is interesting but does not show very convincing NMT results in my opinion).
 
+== Discourse-level NMT / wider context ==
+
+* [[https://arxiv.org/pdf/1711.00513.pdf|Evaluating Discourse Phenomena in Neural Machine Translation]] (Rachel Bawden Rico Sennrich Alexandra Birch Barry Haddow), test suites for evaluating discourse phenomena in translation
+
 == Improved alignment models ==
 
 * [[http://arxiv.org/pdf/1601.03317v3.pdf|Implicit Distortion and Fertility Models for
