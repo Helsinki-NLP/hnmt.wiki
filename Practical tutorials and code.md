@@ -30,3 +30,5 @@
 ## Other links ##
 
 * [Best practices for deep learning in NLP](http://ruder.io/deep-learning-nlp-best-practices/) by Sebastian Ruder
+
+![lstm.jpg](https://bitbucket.org/repo/kgx47y/images/109213935-lstm.jpg)
