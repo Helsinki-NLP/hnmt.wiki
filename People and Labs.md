@@ -1,3 +1,6 @@
+This is moving too quickly and the list below is already way too outdated (and probably was from the beginning) ...
+
+
 ### [NYU](https://github.com/nyu-dl/)
 - [Kyunghyun Cho](https://github.com/kyunghyuncho)
 
