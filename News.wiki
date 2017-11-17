@@ -54,6 +54,10 @@ for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengi
 
 * [[https://arxiv.org/pdf/1711.00513.pdf|Evaluating Discourse Phenomena in Neural Machine Translation]] (Rachel Bawden Rico Sennrich Alexandra Birch Barry Haddow), test suites for evaluating discourse phenomena in translation
 
+== Unsupervised / semi-supervised models ==
+
+* [[https://arxiv.org/pdf/1710.11041.pdf|UNSUPERVISED NEURAL MACHINE TRANSLATION]] (Mikel Artetxe, Gorka Labaka & Eneko Agirre, Kyunghyun Cho), NMT training without parallel data
+
 == Improved alignment models ==
 
 * [[http://arxiv.org/pdf/1601.03317v3.pdf|Implicit Distortion and Fertility Models for
