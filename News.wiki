@@ -106,3 +106,4 @@ Use discrete translation lexicons in neural MT
 
 * [[http://ufal.mff.cuni.cz/mtm16/projects.html|Neural MT Marathon]] in Prague
 * [[http://blogs.helsinki.fi/language-technology/news/finmt-2016/|FINMT 2016]] in Helsinki
+* [[http://blogs.helsinki.fi/language-technology/news/finmt-2017/|FINMT 2017]] in Helsinki
