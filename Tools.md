@@ -66,6 +66,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [nmt-android](https://github.com/harvardnlp/nmt-android) | [Yoon Kim](https://github.com/yoonkim) | [Torch](https://github.com/torch/distro) | NMT for Android|
 | [SGNMT](https://github.com/ucam-smt/sgnmt) | [Cambridge](https://github.com/ucam-smt) | [Blocks](https://github.com/mila-udem/blocks), [Theano](https://github.com/Theano/Theano), [TensorFlow](https://github.com/tensorflow/tensorflow) | |
 | [sockeye](https://github.com/awslabs/sockeye) | [awslabs](https://github.com/awslabs) | [mxnet](https://github.com/apache/incubator-mxnet) | |
+| [tardis](https://github.com/ketranm/tardis) | [Ke Trans](https://github.com/ketranm) | [Torch](https://github.com/torch/distro) | |
 | [tensor2tensor](https://github.com/tensorflow/tensor2tensor) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | |
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
