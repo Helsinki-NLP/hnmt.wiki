@@ -32,7 +32,6 @@
 
 # Links
 
-- [Neural MT demo](http://104.131.78.120)
 - [NMT Seminar in München](http://www.cis.uni-muenchen.de/~fraser/nmt_seminar_2016_SS/) (Alexander Fraser)
 - [Deep Munich](http://www.cis.uni-muenchen.de/~davidk/deep-munich/) (links and info)
 - [SMT - survey](https://alopez.github.io/papers/survey.pdf) (Adam Lopez)
