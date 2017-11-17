@@ -17,6 +17,7 @@
 
 * a small [tutorial](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.html) to get started with [keras](Lhttps://keras.io) ([as iPython notebook](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/keras4nlp.ipynb))
 * a tutorial on [DyNet](http://dynet.readthedocs.io/en/latest/): [part1](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/emnlp2016-dynet-tutorial-part1.pdf)  and [part2](http://www.helsinki.fi/~tiedeman/neuralmt/tutorials/emnlp2016-dynet-tutorial-part2.pdf)
+* [A Primer on Neural Network Models for Natural Language Processing](https://arxiv.org/abs/1510.00726) by Yoav Goldberg
 * Theano [Deep Learning Tutorials](http://deeplearning.net/tutorial/index.html)
     * [Recurrent Neural Networks tutorial](http://deeplearning.net/tutorial/rnnslu.html)
     * [LSTM tutorial](http://deeplearning.net/tutorial/lstm.html) (for Sentiment Analyses)
