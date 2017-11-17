@@ -9,6 +9,7 @@
 ## Other frameworks ##
 
 - [NMT tips](https://github.com/neubig/nmt-tips) (lamtram + CNN, Graham Neubig)
+- [Neural Machine Translation and Sequence-to-sequence Models: A Tutorial](https://arxiv.org/abs/1703.01619v1) by Graham Neubig
 - [NMT with TensorFlow](https://www.tensorflow.org/versions/r0.10/tutorials/seq2seq/index.html)
 
 
