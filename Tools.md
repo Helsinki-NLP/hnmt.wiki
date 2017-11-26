@@ -70,3 +70,7 @@ A list of NMT implementations based on https://github.com/jonsafari/nmt-list
 | [tensor2tensor](https://github.com/tensorflow/tensor2tensor) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | |
 | [textsum](https://github.com/tensorflow/models/tree/master/textsum) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | text sum demo |
 | [im2txt](https://github.com/tensorflow/models/tree/master/im2txt) | Google | [TensorFlow](https://github.com/tensorflow/tensorflow) | image-to-text |
+
+# Workflows for training NMT
+
+* [tape4nmt](https://github.com/shuoyangd/tape4nmt) ([ducttape](https://github.com/jhclark/ducttape) workflow)
