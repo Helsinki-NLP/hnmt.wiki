@@ -7,7 +7,7 @@
 
 == General ==
 
-* [[https://arxiv.org/abs/1712.09662v1|CNN Is All You Need]] (Qiming Chen, Ren Wu) \\ Incredible improvement in BLEU scores - is this for real?
+* [[https://arxiv.org/abs/1712.09662v1|CNN Is All You Need]] (Qiming Chen, Ren Wu) \\ Incredible improvement in BLEU scores - is this for real? Check discussion and see the reason ...
 * [[https://arxiv.org/abs/1706.03762|Attention Is All You Need]] (Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin) \\ The transformer model by Google without convolutions nor recurrent network layers
 * [[https://arxiv.org/abs/1705.03122|Convolutional Sequence to Sequence Learning]] (Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, Yann N. Dauphin) \\
 Facebook's convolutional NMT system, translation accuracy comporable to Google's system but much faster.
