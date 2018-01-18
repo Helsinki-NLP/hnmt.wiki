@@ -58,6 +58,7 @@ for Neural Machine Translation]] (Junyoung Chung, Kyunghyun Cho and Yoshua Bengi
 == Unsupervised / semi-supervised models ==
 
 * [[https://arxiv.org/pdf/1710.11041.pdf|UNSUPERVISED NEURAL MACHINE TRANSLATION]] (Mikel Artetxe, Gorka Labaka & Eneko Agirre, Kyunghyun Cho), NMT training without parallel data
+* [[https://arxiv.org/abs/1711.00043|Unsupervised Machine Translation Using Monolingual Corpora Only]] (Guillaume Lample, Ludovic Denoyer, Marc'Aurelio Ranzato), monolingual sentence representations mapped through latent space
 
 == Improved alignment models ==
 
